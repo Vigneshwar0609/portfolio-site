@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" fill="none">
+ <defs>
+  <linearGradient id="b" x1="0" y1="0" x2="560" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#ded5ff"/><stop offset="1" stop-color="#a4a3f0"/></linearGradient>
+  <linearGradient id="p" x1="0" y1="0" x2="180" y2="265" gradientUnits="userSpaceOnUse"><stop stop-color="#3147df"/><stop offset="1" stop-color="#121e65"/></linearGradient>
+  <linearGradient id="mt" x1="0" y1="0" x2="0" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#ffc1aa"/><stop offset="1" stop-color="#b9a7ef"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#3f367e" flood-opacity=".3"/></filter>
+ </defs>
+ <rect width="560" height="340" fill="url(#b)"/>
+ <path d="M-15 290 240 50 615 165V365H-15Z" fill="#c4b9fa"/>
+ <circle cx="540" cy="10" r="105" fill="#e9e4ff" opacity=".5"/>
+ <g transform="translate(319 83) rotate(12 77 144)" filter="url(#shadow)">
+  <rect width="150" height="270" rx="26" fill="#e2e5f1" stroke="#7b7c9a" stroke-width="3"/><rect x="7" y="7" width="136" height="256" rx="20" fill="#f8f9ff"/>
+  <rect x="46" y="15" width="56" height="9" rx="5" fill="#1a2443"/>
+  <text x="23" y="50" fill="#28365a" font-family="Arial" font-size="11" font-weight="700">Your space</text>
+  <rect x="21" y="63" width="108" height="62" rx="12" fill="#d6ddff"/>
+  <circle cx="45" cy="90" r="15" fill="#6b7ee5"/><path d="m41 83 11 7-11 7z" fill="#fff"/>
+  <rect x="67" y="80" width="45" height="5" rx="2.5" fill="#8b97d3"/><rect x="67" y="91" width="30" height="5" rx="2.5" fill="#b0badf"/>
+  <rect x="21" y="137" width="48" height="50" rx="10" fill="#e6e8fb"/><rect x="80" y="137" width="48" height="50" rx="10" fill="#f7e6d9"/>
+  <rect x="21" y="198" width="108" height="10" rx="5" fill="#dfe2ed"/>
+  <rect x="21" y="220" width="70" height="7" rx="3.5" fill="#dfe2ed"/>
+ </g>
+ <g transform="translate(109 27) rotate(-12 99 166)" filter="url(#shadow)">
+  <rect width="198" height="340" rx="34" fill="#1b2145" stroke="#a2aee1" stroke-width="5"/>
+  <rect x="9" y="9" width="180" height="321" rx="26" fill="url(#p)"/>
+  <rect x="70" y="17" width="58" height="10" rx="5" fill="#151b3c"/>
+  <text x="23" y="44" fill="white" font-family="Arial" font-size="9" font-weight="700">9:41</text>
+  <text x="23" y="79" fill="white" font-family="Arial" font-size="17" font-weight="700">Discover</text>
+  <text x="23" y="101" fill="white" font-family="Arial" font-size="17" font-weight="700">new experiences.</text>
+  <rect x="23" y="118" width="151" height="22" rx="10" fill="#ffffff22"/>
+  <circle cx="35" cy="129" r="4" stroke="white" stroke-width="1.1"/><path d="m38 132 3 3" stroke="white"/><rect x="47" y="127" width="54" height="4" rx="2" fill="#fff" opacity=".5"/>
+  <rect x="23" y="153" width="151" height="101" rx="12" fill="url(#mt)"/>
+  <circle cx="142" cy="178" r="13" fill="#ffdfb6"/>
+  <path d="M23 237 62 182l39 34 17-16 56 36v18H23Z" fill="#7769ca"/>
+  <path d="m23 239 46-26 30 14 36-16 39 28v15H23Z" fill="#4c4da4"/>
+  <rect x="23" y="264" width="68" height="10" rx="5" fill="#d4d8ff"/>
+  <rect x="23" y="281" width="121" height="6" rx="3" fill="#8694db"/>
+  <rect x="61" y="317" width="75" height="4" rx="2" fill="#d7dcff"/>
+ </g>
+ <path d="M39 70h43M60 48v43" stroke="#fff" stroke-opacity=".56" stroke-width="2"/>
+</svg>

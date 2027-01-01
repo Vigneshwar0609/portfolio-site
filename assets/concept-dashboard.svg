@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" fill="none">
+ <defs><linearGradient id="bg" x1="70" y1="0" x2="560" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#b5d9fa"/><stop offset="1" stop-color="#79b4ed"/></linearGradient><linearGradient id="chart" x1="0" y1="146" x2="0" y2="251" gradientUnits="userSpaceOnUse"><stop stop-color="#2c82eb" stop-opacity=".8"/><stop offset="1" stop-color="#99cfff" stop-opacity=".3"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1b487a" flood-opacity=".28"/></filter></defs>
+ <rect width="560" height="340" fill="url(#bg)"/>
+ <circle cx="514" cy="32" r="128" fill="#d7ecff" opacity=".35"/>
+ <path d="M0 300 155 30 560 145v195H0Z" fill="#c5e0fc" opacity=".3"/>
+ <g transform="translate(40 47) rotate(4 240 139)" filter="url(#shadow)">
+  <rect width="480" height="285" rx="20" fill="#26364c" stroke="#809ec4" stroke-width="3"/><rect x="7" y="7" width="466" height="270" fill="#f5f8ff" rx="14"/>
+  <path d="M7 21q0-14 14-14h438q14 0 14 14v20H7Z" fill="#24374c"/>
+  <circle cx="22" cy="24" r="4" fill="#ff7477"/><circle cx="36" cy="24" r="4" fill="#ffcf76"/><circle cx="50" cy="24" r="4" fill="#76d893"/>
+  <path d="M7 41h59v236H21q-14 0-14-14Z" fill="#20344e"/>
+  <rect x="18" y="58" width="34" height="34" rx="8" fill="#386fea"/><path d="m28 72 6-6 6 6v9H28Z" fill="#eef3ff"/>
+  <g stroke="#9aaec8" stroke-width="2" stroke-linecap="round"><path d="M26 110h19M26 115h13M26 144h19M26 149h15M26 178h19M26 183h12"/></g>
+  <text x="83" y="65" font-family="Arial" font-size="14" font-weight="700" fill="#2d3c59">Operations overview</text>
+  <rect x="83" y="76" width="113" height="48" rx="8" fill="white"/><rect x="205" y="76" width="113" height="48" rx="8" fill="white"/><rect x="327" y="76" width="130" height="48" rx="8" fill="white"/>
+  <g font-family="Arial"><text x="94" y="92" font-size="8" fill="#8492a9">OPEN TASKS</text><text x="94" y="110" font-size="16" font-weight="700" fill="#345787">—</text><text x="216" y="92" font-size="8" fill="#8492a9">TEAM STATUS</text><text x="216" y="110" font-size="16" font-weight="700" fill="#345787">Overview</text><text x="338" y="92" font-size="8" fill="#8492a9">ACTIVITY</text><text x="338" y="110" font-size="16" font-weight="700" fill="#345787">Trends</text></g>
+  <rect x="83" y="134" width="248" height="128" rx="9" fill="white"/><rect x="340" y="134" width="117" height="128" rx="9" fill="white"/>
+  <text x="95" y="153" font-family="Arial" font-size="10" font-weight="700" fill="#45577b">Activity overview</text>
+  <g stroke="#d9e4f2" stroke-width="1"><path d="M96 183h221M96 207h221M96 231h221M96 249h221"/></g>
+  <path d="M96 234c17-10 18-25 42-17s35-28 57-18 23-24 45-16 35-15 45-20 14 5 32-11v97H96Z" fill="url(#chart)"/>
+  <path d="M96 234c17-10 18-25 42-17s35-28 57-18 23-24 45-16 35-15 45-20 14 5 32-11" stroke="#337cec" stroke-width="3" stroke-linecap="round"/>
+  <text x="352" y="153" font-family="Arial" font-size="10" font-weight="700" fill="#45577b">Distribution</text>
+  <circle cx="398" cy="201" r="27" stroke="#e7edf7" stroke-width="12"/><circle cx="398" cy="201" r="27" stroke="#3278e5" stroke-width="12" stroke-dasharray="100 170" transform="rotate(-90 398 201)"/><circle cx="398" cy="201" r="27" stroke="#9b86e0" stroke-width="12" stroke-dasharray="38 170" transform="rotate(129 398 201)"/>
+  <rect x="357" y="243" width="81" height="5" rx="3" fill="#dbe4f3"/>
+ </g>
+</svg>
