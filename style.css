@@ -214,3 +214,7 @@ body:has(dialog[open]) { overflow:hidden; }
 @keyframes examplePulse{50%{box-shadow:0 0 0 5px #2547d81c;}}
 .studio-play{border:1px solid #c5cce7;border-radius:5px;background:#edf0ff;color:var(--blue);font-weight:700;font-size:11px;padding:7px 11px;white-space:nowrap;}
 .studio-play:hover{border-color:var(--blue);}
+
+.direction-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.1em;}
+.direction-arrow.arrow-se{transform:rotate(90deg)}.direction-arrow.arrow-sw{transform:rotate(180deg)}.direction-arrow.arrow-nw{transform:rotate(-90deg)}
+.round-link .direction-arrow{width:19px;height:19px;}
